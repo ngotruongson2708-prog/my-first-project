@@ -1,0 +1,21 @@
+# --- Loại bỏ file rác của Altium Designer ---
+History/
+Project\ Outputs*/
+*.PcbDoc.bak
+*.SchDoc.bak
+*.PrjPcbStructure
+
+# --- Loại bỏ file rác biên dịch của STM32 (CubeIDE/Keil) ---
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.list
+*.map
+
+# --- Loại bỏ file tạm của hệ thống ---
+.DS_Store
+Thumbs.db
